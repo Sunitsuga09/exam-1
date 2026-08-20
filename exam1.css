@@ -1,0 +1,49 @@
+/* Universal Selector */
+*{
+    color: rgb(13, 13, 13);
+    font-family: Arial, sans-serif;
+}
+
+/* Grouping Selector */
+h1, h2, h3, p, footer{
+    color: #1e293b;
+}
+
+/* Class Selector */
+.card{
+    background-color: lightgray;
+   
+}
+
+.cihuy{
+    margin: 100px;
+}
+
+.size{
+     font-size:larger
+}
+
+.hijau{
+    border-color: green;
+}
+.header{
+    background-color: lightblue;
+}
+
+.kapungkap{
+    border: 10px solid;
+}
+
+/* ID Selector */
+#asek{
+    color: blue;
+
+}
+
+#ungu{
+    color: purple;
+}
+
+#orange{
+    color: orange;
+}
